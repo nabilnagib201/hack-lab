@@ -34,7 +34,7 @@ const CHALLENGES = {
     title: 'دفتر الزوار — Stored XSS',
     tag: 'XSS',
     goal: 'خزّن تعليق فيه كود، وخليه يشتغل تاني لما الصفحة تفتح (يكفي <span class="flag">alert(1)</span>).',
-    hint: 'التعليقات بتتحفظ في المتصفح وبتترسم كـ HTML. جرّب: <span class="flag">&lt;script&gt;alert(1)&lt;/script&gt;</span>',
+    hint: 'التعليقات بتتحفظ في المتصفح وبتترسم كـ HTML. جرّب: <span class="flag">&lt;img src=x onerror=alert(1)&gt;</span>',
     flag: 'HACKLAB{st0r3d_xss}'
   },
   idor: {
